@@ -1,0 +1,23 @@
+info:
+  name: updateStudent
+  type: http
+  seq: 5
+
+http:
+  method: PUT
+  url: http://localhost:8080/student
+  body:
+    type: json
+    data: |2-
+       {
+          "email": "souvik1@gmail.com",
+          "name": "Souvik Roy",
+          "registrationNumber": "REG253623"
+        }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
